@@ -1,0 +1,27 @@
+{
+  "files": {
+    "main.css": "/static/css/main.ebf5666c.chunk.css",
+    "main.js": "/static/js/main.547d903c.chunk.js",
+    "main.js.map": "/static/js/main.547d903c.chunk.js.map",
+    "runtime-main.js": "/static/js/runtime-main.07024813.js",
+    "runtime-main.js.map": "/static/js/runtime-main.07024813.js.map",
+    "static/js/2.31cbca7f.chunk.js": "/static/js/2.31cbca7f.chunk.js",
+    "static/js/2.31cbca7f.chunk.js.map": "/static/js/2.31cbca7f.chunk.js.map",
+    "index.html": "/index.html",
+    "precache-manifest.164fa3d1ee62659163104427c6787107.js": "/precache-manifest.164fa3d1ee62659163104427c6787107.js",
+    "service-worker.js": "/service-worker.js",
+    "static/css/main.ebf5666c.chunk.css.map": "/static/css/main.ebf5666c.chunk.css.map",
+    "static/media/Logo.jpg": "/static/media/Logo.e2db2d2a.jpg",
+    "static/media/QuestionDie.png": "/static/media/QuestionDie.2353553b.png",
+    "static/media/error.png": "/static/media/error.1898d69c.png",
+    "static/media/info.png": "/static/media/info.7119ddad.png",
+    "static/media/tree.png": "/static/media/tree.b8642256.png",
+    "static/media/water.png": "/static/media/water.545f60fe.png"
+  },
+  "entrypoints": [
+    "static/js/runtime-main.07024813.js",
+    "static/js/2.31cbca7f.chunk.js",
+    "static/css/main.ebf5666c.chunk.css",
+    "static/js/main.547d903c.chunk.js"
+  ]
+}
